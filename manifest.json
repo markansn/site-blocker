@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Basic Site Blocker",
+  "version": "1.0",
+  "description": "Blocks access to specified websites",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

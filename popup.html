@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Site Blocker</h1>
+    <p class="subtitle">Manage your blocked sites</p>
+    
+    <div class="redirect-section">
+      <label for="redirectInput" class="label">Redirect URL</label>
+      <input 
+        type="text" 
+        id="redirectInput" 
+        placeholder="https://www.markanson.com"
+        class="redirect-input"
+      >
+    </div>
+    
+    <div class="add-section">
+      <input 
+        type="text" 
+        id="siteInput" 
+        placeholder="Enter domain (e.g., facebook.com)"
+        class="site-input"
+      >
+      <button id="addBtn" class="btn btn-primary">Add Site</button>
+    </div>
+    
+    <div class="blocked-sites">
+      <h2>Blocked Sites</h2>
+      <ul id="siteList" class="site-list">
+        <!-- Sites will be dynamically added here -->
+      </ul>
+      <p id="emptyMessage" class="empty-message">No sites blocked yet. Add a site above to get started.</p>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
+
